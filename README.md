@@ -8,4 +8,4 @@
    - Modern gradient design with smooth animations
    
    ## Live Demo
-   https://github.com/will355/To-Do-List-App.git
+  https://will355.github.io/To-Do-List-App/
